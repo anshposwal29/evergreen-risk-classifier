@@ -1,0 +1,14 @@
+# Pinned to the versions used during development.
+# Core
+openai==2.7.1
+pandas==2.2.3
+numpy==2.1.3
+tqdm==4.67.1
+
+# Dataset acquisition (HuggingFace sources — see DATA.md)
+datasets==4.8.5
+huggingface_hub==1.17.0
+jsonlines==4.0.0
+
+# Standard-library modules also used (no install needed):
+#   asyncio, collections, datetime, hashlib, json, os, pathlib, re, sys, time, xml

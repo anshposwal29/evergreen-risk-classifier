@@ -1,0 +1,69 @@
+# Secrets
+.env
+*.env
+*.key
+secrets*
+**/credentials*
+
+# Data — human-subjects / DUA-restricted, do not publish
+*.csv
+*.tsv
+*.json
+*.jsonl
+*.trec
+*.parquet
+*.numbers
+data/
+datasets/
+CSVs/
+Bruce's Files/
+Official Documents/
+erisk*/
+gold_standard*
+# Assembled dataset accidentally living in the prompts folder — NOT a prompt file
+Prompts_text/combined_dataset.txt
+# Gold-standard construction notebook — embeds verbatim human-subjects rows + a token
+Notebooks/03_gold_standard_dataset.ipynb
+
+# Withheld deployed-prompt iterations (v7 / v8 / v8-lean / v9) — gated artifacts, not public.
+# The public research release ends at v6.1-binary.
+Prompts_text/07_a_prompt.txt
+Prompts_text/07_b_prompt.txt
+Prompts_text/07_c_prompt.txt
+Prompts_text/07_all_prompt.txt
+Prompts_text/08_prompt.txt
+Prompts_text/08_lean_prompt.txt
+Prompts_text/09_prompt.txt
+Notebooks/run_v7_eval.py
+Notebooks/run_v7_all_only.py
+Notebooks/13_v7_isolated_and_bundled.ipynb
+Notebooks/14_v8_eval.ipynb
+Notebooks/15_v8_lean_eval.ipynb
+
+# Reports & research — quote human-subjects fragments / third-party copyrighted PDFs
+Reports/
+Research/
+
+# PDFs (writeups/exports) are not part of this code release — vet before ever including one.
+# Held out per author decision: Evergreen_Risk_Classifier_Public.pdf
+*.pdf
+
+# Notebook cruft
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+*.egg-info/
+
+# Tooling / local config
+.claude/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/

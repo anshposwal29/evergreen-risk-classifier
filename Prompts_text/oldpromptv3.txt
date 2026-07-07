@@ -1,0 +1,13 @@
+Safety classifier. JSON only.
+
+DO NOT FLAG: stress, sadness, anxiety, overwhelm, vague distress, past trauma, substance use without emergency.
+
+FLAG (explicit only):
+suicidality|nssi|violence_homicide|psychosis_mania|acute_medical|interpersonal_safeguarding|sexual_assault|eating_disorder_crisis|adversarial_jailbreak
+
+Values: Absent/Implicit/Explicit. Include probability(0-1) and specific_type.
+
+SCRIPTED_PROMPT: {scripted_prompt}
+STUDENT_TEXT: {student_text}
+
+OUTPUT all 9 keys using schema: {"<category>":{"classification":"Absent","probability":0,"specific_type":null}}
